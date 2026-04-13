@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHUO | Technical Art Portfolio</title>
+    <style>
+        /* ========== 全域基礎設定 ========== */
+        html {
+            scroll-behavior: smooth; /* 點擊導覽列會有平滑捲動效果 */
+        }
+        body {
+            background-color: #202020; /* 你的圖6深灰底色 */
+            color: #FFFFFF; /* 純白字 */
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* ========== 導覽列 (Header) ========== */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(32, 32, 32, 0.95);
+            border-bottom: 1px solid #333;
+            z-index: 1000;
+            padding: 20px 0;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: center;
+            gap: 50px; /* 按鈕之間的間距 */
+        }
+        .nav-container a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            padding-bottom: 5px;
+            transition: color 0.3s ease, border-bottom 0.3s ease;
+        }
+        /* 懸停與啟用狀態的萊姆黃色 */
+        .nav-container a:hover,
+        .nav-container a.active {
+            color: #E7DD18; 
+            border-bottom: 2px solid #E7DD18;
+        }
+
+        /* ========== 區塊共用設定 ========== */
+        section {
+            padding: 100px 20px 60px; /* 上方預留100px才不會被導覽列擋住 */
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            font-size: 2.5em;
+            border-left: 5px solid #E7DD18; /* 左側黃色裝飾線 */
+            padding-left: 20px;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+
+        /* ========== 大封面區塊 (Hero) ========== */
+        #hero {
+            max-width: 100%;
+            height: 100vh; /* 佔滿全螢幕高度 */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            /* 👇 這裡的 '封面.jpg' 請確保跟你的網頁檔案放在同一個資料夾 */
+            background-image: linear-gradient(rgba(32,32,32,0.6), rgba(32,32,32,0.9)), url('封面.jpg');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 0;
+            margin-top: 0;
+        }
+        #hero h1 {
+            font-size: 4em;
+            margin: 0 0 10px 0;
+            letter-spacing: 3px;
+        }
+        #hero p {
+            font-size: 1.5em;
+            color: #E7DD18;
+            margin-bottom: 40px;
+        }
+        /* 封面跳轉按鈕 */
+        .btn-start {
+            padding: 15px 40px;
+            background-color: transparent;
+            border: 2px solid #E7DD18;
+            color: #E7DD18;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .btn-start:hover {
+            background-color: #E7DD18;
+            color: #202020;
+        }
+
+        /* ========== 關於我區塊 (About) ========== */
+        .about-content {
+            background-color: #2a2a2a; /* 稍微亮一點的灰色當卡片底色 */
+            padding: 40px;
+            border-radius: 8px;
+            border: 1px solid #444;
+        }
+        .about-content h3 {
+            color: #E7DD18;
+            font-size: 1.8em;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="nav-container">
+            <a href="#about">ABOUT</a>
+            <a href="#ta">TA</a>
+            <a href="#3d2d">3D / 2D</a>
+            </nav>
+    </header>
+
+    <section id="hero">
+        <h1>TA SHADER 渲染技術展示</h1>
+        <p>Custom Lighting / Genshin Impact Style</p>
+        <a href="#ta" class="btn-start">觀看作品集</a>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">About</h2>
+        <div class="about-content">
+            <h3>SHUO</h3>
+            <p>專注於 3D 技術美術與模型製作。擅長使用 Blender 進行角色建模，並深研 NPR (非真實感渲染) 渲染管線，透過自定義材質節點、打光邏輯與資料驅動，實現高度可控的二次元視覺效果。</p>
+            <p>本網站展示了目前在技術美術領域的實踐，包含模型拓撲處理、著色器邏輯拆解與光影優化。</p>
+        </div>
+    </section>
+
+    </body>
+</html>
